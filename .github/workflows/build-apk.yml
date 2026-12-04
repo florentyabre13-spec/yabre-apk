@@ -36,7 +36,7 @@ jobs:
         run: |
           sudo apt-get update -y
           sudo apt-get install -y --no-install-recommends \
-            git zip unzip openjdk-17-jdk python3-pip python3-setuptools wheel \
+            git zip unzip openjdk-17-jdk python3-pip python3-setuptools python3-wheel \
             autoconf automake libtool pkg-config \
             zlib1g-dev libncurses-dev cmake libffi-dev libssl-dev \
             libjpeg-dev libpng-dev lld
