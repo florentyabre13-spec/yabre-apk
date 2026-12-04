@@ -16,6 +16,5 @@ android.permissions = INTERNET,ACCESS_NETWORK_STATE,RECORD_AUDIO,CAMERA,READ_EXT
 
 android.api = 33
 android.minapi = 24
-android.sdk = 33
 android.build_tools_version = 33.0.2
 android.archs = arm64-v8a
