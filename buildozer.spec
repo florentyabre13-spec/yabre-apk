@@ -2,6 +2,7 @@
 title = YABRE
 package.name = yabre
 package.domain = bf.yabre.app
+version = 0.1
 
 source.dir = .
 source.include_exts = py,png,jpg,jpeg,kv,json
