@@ -49,9 +49,9 @@ jobs:
 
       - name: Build Android APK
         env:
-          YES_TO_ALL: "1"
+          JAVA_HOME: /usr/lib/jvm/temurin-17-jdk-amd64
         run: |
-          yes | buildozer android debug
+          buildozer android debug
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
